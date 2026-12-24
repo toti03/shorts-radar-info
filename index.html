@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shorts Radar Upload</title>
-  <meta name="description" content="Shorts Radar Upload is a personal tool that helps its owner upload and check their own YouTube Shorts.">
+  <meta name="description" content="Shorts Radar Upload is a personal tool that helps its owner upload their own YouTube Shorts and privately study public YouTube Shorts metadata.">
   <style>
     :root {
       --bg: #f7f8fa;
@@ -67,7 +67,7 @@
     <header>
       <div class="logo" aria-hidden="true">▶</div>
       <h1>Shorts Radar Upload</h1>
-      <p class="tagline">A personal tool for uploading YouTube Shorts to the owner’s own channel</p>
+      <p class="tagline">A personal tool for uploading YouTube Shorts to the owner’s own channel and privately studying public Shorts statistics</p>
     </header>
 
     <div class="card">
@@ -78,10 +78,19 @@
         status of those videos. It is not offered to other people, has no sign-up, and does not
         collect information about anyone other than its owner.
       </p>
+      <p>
+        The same owner also uses a companion analysis script on the owner’s own private server. It reads
+        publicly available YouTube Shorts metadata (for example view counts, video length and upload
+        frequency) through the YouTube Data API v3, solely for the owner’s own private, non-public study
+        to help plan and run the owner’s own channel. Numbers calculated by the owner’s script (derived
+        metrics such as views-per-hour growth) are the owner’s own estimates and are clearly labelled as
+        not being official YouTube data.
+      </p>
       <ul>
         <li>Used only by the owner, on the owner’s own YouTube channel — not provided to other people</li>
         <li>Uploads videos only to the channel of the authorized account owner</li>
-        <li>No advertising, no analytics, no selling or sharing of data</li>
+        <li>No advertising, no targeting, no selling and no sharing of data</li>
+        <li>Public Shorts metadata is analysed privately by the owner only; derived metrics are labelled as the owner’s own estimates, not official YouTube data</li>
       </ul>
     </div>
 
@@ -95,6 +104,11 @@
       <p>
         The sign-in token is stored only on the owner’s own PC. The channel name and upload status
         are also stored in the owner’s own private web app. They are never sold or used for advertising.
+      </p>
+      <p>
+        Public Shorts metadata used for the owner’s private analysis is read with a restricted YouTube
+        Data API v3 key (read-only public information, no Google Account access). It is stored only on
+        the owner’s own private server and is not shared with anyone.
       </p>
     </div>
 
@@ -116,6 +130,12 @@
         <strong>Shorts Radar Upload</strong>는 채널 소유자 본인이 자신의 유튜브 채널에 쇼츠(Shorts) 영상을
         올리고 업로드 상태를 확인하기 위해 직접 운영하는 개인용 보조 도구입니다. 다른 사람에게 제공하지
         않으며, 회원가입 기능이 없습니다.
+      </p>
+      <p>
+        같은 소유자가 본인 서버에서 비공개로 유튜브 공개 쇼츠의 메타데이터(조회수·길이·업로드 빈도 등)를
+        참고해 자기 채널의 기획·운영을 돕는 분석을 합니다. 이때 읽는 값은 YouTube Data API v3로 받은 공개
+        정보뿐이며, 스크립트가 직접 계산한 지표(시간당 조회수 증가 등)는 YouTube 공식 데이터가 아닌
+        소유자 본인의 자체 추정치라고 구분해 표시합니다. 광고·타깃팅·판매·제3자 제공은 하지 않습니다.
       </p>
       <p>사용하는 Google 권한은 두 개뿐입니다.</p>
       <ul>

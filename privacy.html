@@ -56,9 +56,12 @@
       <h2>1. Overview</h2>
       <p>
         Shorts Radar Upload (“the App”) is a personal, owner-operated tool used by a single YouTube
-        channel owner to upload their own short-form videos and check their upload status. It is not
-        provided to other people and has no other users. This policy explains what information the
-        App accesses through Google APIs and how it is handled.
+        channel owner to upload their own short-form videos and check their upload status. The same
+        owner also uses the App’s companion analysis script on the owner’s own private server to study
+        publicly available YouTube Shorts metadata (for example view counts, length and upload
+        frequency) for the owner’s own channel planning. It is not provided to other people and has
+        no other users. This policy explains what information the App accesses through Google APIs
+        and how it is handled.
       </p>
     </div>
 
@@ -82,10 +85,34 @@
     </div>
 
     <div class="card">
-      <h2>3. How the data is used</h2>
+      <h2>3. Public YouTube data and derived metrics</h2>
+      <p>
+        For the owner’s private study and channel planning, the App reads publicly available YouTube
+        Shorts metadata through the YouTube Data API v3 using a restricted API key (for example view
+        counts, likes, comment counts, video length, publish time, upload frequency and public
+        channel statistics such as subscriber count). This is public information only; it does not
+        involve any other person’s Google Account or private data.
+      </p>
+      <p>
+        From these public statistics the owner’s script may calculate derived metrics (for example
+        views-per-hour growth, 6-hour vs 24-hour acceleration, and views per subscriber). These
+        derived metrics are the owner’s own estimates. They are clearly labelled as generated
+        independently by the owner and not sourced directly from YouTube’s API, and they are not
+        official YouTube data.
+      </p>
+      <p>
+        All of this data stays on the owner’s own private server. It is not used for advertising or
+        targeting and is not sold or shared with third parties. Public statistics and derived metrics
+        are kept for up to 36 months; other data follows the standard 30-day refresh and deletion rules.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>4. How the data is used</h2>
       <ul>
         <li>To upload the owner’s approved videos to the owner’s own YouTube channel</li>
         <li>To check the owner’s channel name and the public status and view count of uploaded videos, in order to track upload status</li>
+        <li>To read publicly available Shorts metadata and calculate the owner’s own derived metrics for private channel planning (clearly labelled as not official YouTube data)</li>
       </ul>
       <p>
         The App does not use Google user data for advertising, profiling, or any purpose unrelated to
@@ -94,9 +121,10 @@
     </div>
 
     <div class="card">
-      <h2>4. Storage and sharing</h2>
+      <h2>5. Storage and sharing</h2>
       <ul>
         <li>The sign-in token (OAuth credentials) is stored only on the owner’s own PC and is not transmitted to anyone else. The channel name and upload status are also stored in the owner’s own private web app.</li>
+        <li>Public Shorts metadata and the owner’s derived metrics are stored only on the owner’s own private server (up to 36 months) and are never shared.</li>
         <li>The App does not sell or rent Google user data, and does not use it for advertising.</li>
         <li>The App does not share Google user data with third parties.</li>
         <li>The App does not use Google user data to train or improve general-purpose AI or machine learning models.</li>
@@ -110,7 +138,7 @@
     </div>
 
     <div class="card">
-      <h2>5. YouTube API Services</h2>
+      <h2>6. YouTube API Services</h2>
       <p>
         The App uses YouTube API Services. By using the App, you agree to be bound by the
         <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a> and the
@@ -119,7 +147,7 @@
     </div>
 
     <div class="card">
-      <h2>6. Revoking access and deleting data</h2>
+      <h2>7. Revoking access and deleting data</h2>
       <p>
         You can remove the App’s access at any time from your Google Account:
       </p>
@@ -135,7 +163,7 @@
     </div>
 
     <div class="card">
-      <h2>7. Contact</h2>
+      <h2>8. Contact</h2>
       <p>
         For any privacy questions or requests, contact:
         <a href="mailto:goldtoti05@gmail.com">goldtoti05@gmail.com</a>
@@ -154,6 +182,13 @@
       </ul>
       <p>
         로그인 토큰은 사용자 PC에만 저장하고, 채널 이름과 올린 상태는 사용자 본인의 비공개 웹앱에도 저장합니다. 판매하거나 광고에 쓰지 않고 제3자에게 제공하지 않습니다.
+      </p>
+      <p>
+        같은 소유자가 본인 서버에서 비공개로 유튜브 공개 쇼츠의 메타데이터(조회수·길이·업로드 빈도 등)를
+        읽어 채널 기획·운영에 참고합니다. 이때 쓰는 값은 YouTube Data API v3로 받은 공개 정보뿐입니다.
+        스크립트가 직접 계산한 지표(시간당 조회수 증가 등)는 YouTube 공식 데이터가 아닌 소유자의 자체
+        추정치라고 구분해 표시하며, 최대 36개월까지 소유자 서버에만 보관합니다. 광고·타깃팅·판매·제3자
+        제공은 하지 않습니다.
       </p>
       <p>
         권한 해제: <a href="https://myaccount.google.com/permissions" rel="noopener">https://myaccount.google.com/permissions</a><br>
