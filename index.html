@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shorts Radar Upload</title>
+  <meta name="description" content="Shorts Radar Upload is a personal tool that helps its owner upload and check their own YouTube Shorts.">
+  <style>
+    :root {
+      --bg: #f7f8fa;
+      --card: #ffffff;
+      --text: #1b1f24;
+      --muted: #5b6573;
+      --accent: #d93a3a;
+      --border: #e3e7ec;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 760px; margin: 0 auto; padding: 32px 20px 56px; }
+    header { text-align: center; padding: 28px 0 8px; }
+    .logo {
+      width: 56px; height: 56px; margin: 0 auto 14px;
+      border-radius: 14px; background: var(--accent);
+      display: flex; align-items: center; justify-content: center;
+      color: #fff; font-size: 28px;
+    }
+    h1 { font-size: 28px; margin: 0 0 6px; letter-spacing: -0.01em; }
+    .tagline { color: var(--muted); margin: 0; font-size: 15px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 24px 24px 20px; margin-top: 22px;
+    }
+    h2 { font-size: 18px; margin: 0 0 10px; }
+    p { margin: 0 0 12px; }
+    ul { margin: 0 0 12px; padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: #1a56db; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code {
+      background: #f0f2f5; border-radius: 5px; padding: 1px 6px;
+      font-size: 13px; word-break: break-all;
+    }
+    .links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 16px; }
+    .links a {
+      display: inline-block; padding: 9px 16px; border-radius: 10px;
+      border: 1px solid var(--border); background: #fff; color: var(--text);
+      font-size: 14px; font-weight: 600;
+    }
+    footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 28px; }
+    footer a { color: inherit; text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #121417; --card: #1b1e23; --text: #e8ecf1; --muted: #9aa4b2; --border: #2d323a; }
+      a { color: #8ab4ff; }
+      .links a { background: #1b1e23; }
+      code { background: #262b33; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="logo" aria-hidden="true">▶</div>
+      <h1>Shorts Radar Upload</h1>
+      <p class="tagline">A personal tool for uploading YouTube Shorts to the owner’s own channel</p>
+    </header>
+
+    <div class="card">
+      <h2>About this app</h2>
+      <p>
+        <strong>Shorts Radar Upload</strong> is a personal, owner-operated utility. It is used by its
+        owner alone to upload short-form videos to their own YouTube channel and to check the upload
+        status of those videos. It is not offered to other people, has no sign-up, and does not
+        collect information about anyone other than its owner.
+      </p>
+      <ul>
+        <li>Used only by the owner, on the owner’s own YouTube channel — not provided to other people</li>
+        <li>Uploads videos only to the channel of the authorized account owner</li>
+        <li>No advertising, no analytics, no selling or sharing of data</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Permissions used</h2>
+      <p>Shorts Radar Upload requests only these two Google OAuth permissions:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — to upload the videos the owner has approved to the owner’s own channel.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — to check the owner’s channel name and the public status (visibility) and view count of the owner’s uploaded videos.</li>
+      </ul>
+      <p>
+        The sign-in token, channel ID, and channel name are stored only on the owner’s own PC.
+        They are never sold or used for advertising.
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>Links</h2>
+      <div class="links">
+        <a href="privacy.html">Privacy Policy · 개인정보처리방침</a>
+        <a href="terms.html">Terms of Service · 서비스 이용약관</a>
+      </div>
+      <p style="margin-top:16px">
+        You can remove the app’s access at any time in your Google Account:
+        <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>
+      </p>
+    </div>
+
+    <div class="card">
+      <h2>한국어 안내</h2>
+      <p>
+        <strong>Shorts Radar Upload</strong>는 채널 소유자 본인이 자신의 유튜브 채널에 쇼츠(Shorts) 영상을
+        올리고 업로드 상태를 확인하기 위해 직접 운영하는 개인용 보조 도구입니다. 다른 사람에게 제공하지
+        않으며, 회원가입 기능이 없습니다.
+      </p>
+      <p>사용하는 Google 권한은 두 개뿐입니다.</p>
+      <ul>
+        <li><code>youtube.upload</code> — 승인한 영상을 본인 채널에 올리기</li>
+        <li><code>youtube.readonly</code> — 본인 채널 이름과 올린 영상의 공개 상태·조회수 확인</li>
+      </ul>
+      <p>
+        로그인 토큰, 채널 번호, 채널 이름은 사용자 PC에만 저장하며 판매하거나 광고에 쓰지 않습니다.<br>
+        권한 해제: <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a><br>
+        문의: <a href="mailto:goldtoti05@gmail.com">goldtoti05@gmail.com</a>
+      </p>
+    </div>
+
+    <footer>
+      © 2026 Shorts Radar Upload · Contact: <a href="mailto:goldtoti05@gmail.com">goldtoti05@gmail.com</a><br>
+      Uses YouTube API Services · <a href="https://www.youtube.com/t/terms" rel="noopener">YouTube Terms of Service</a> ·
+      <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>
+    </footer>
+  </div>
+</body>
+</html>
